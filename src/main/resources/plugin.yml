@@ -1,0 +1,6 @@
+name: CoinsMenus
+version: '1.0'
+main: de.coinsapi.coinsMenus.CoinsMenus
+api-version: '1.21'
+authors: [ coinsapi ]
+description: Simple OnlyUp Game Mode
